@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+results/
+mlruns/
+data/
+*.nc
+*.zarr/
+.ipynb_checkpoints/
